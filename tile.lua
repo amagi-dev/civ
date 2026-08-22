@@ -10,8 +10,8 @@ Tile.__index = Tile
 
 Tile.size =
 {
-    width = sprite:getWidth(),
-    height = sprite:getHeight()
+    width = 32,
+    height = 27
 }
 
 
@@ -19,7 +19,9 @@ Tile.size =
 function Tile.new(pos)
 
     local self = setmetatable({}, Tile)
+    --self.quad = love.graphics.newQuad(32, 0,32,27, sprite:getDimensions())
 
+    self.quad = love.graphics.newQuad(0, 0,Tile.size.width,Tile.size.height, sprite:getDimensions())
 
     local offsetSize = 0
     if(pos.y % 2 == 1) then
@@ -38,6 +40,18 @@ function Tile.new(pos)
 
     return self
 end
+
+
+-- Quad setting
+function Tile:setUnit(unitType)
+
+    if(unitType == "Human") then
+        self.quad = love.graphics.newQuad(Tile.size.width, 0,Tile.size.width,Tile.size.height, sprite:getDimensions())
+    end
+
+
+end
+
 
 
 return Tile

@@ -1,9 +1,11 @@
 local TileManager = require("tile_manager")
 local Camera = require("lib.hump.camera")
 
+-- Base window size
 local BASE_WINDOW_WIDTH = 2560
 local BASE_WINDOW_HEIGHT = 1440
 
+-- Current window size
 local windowWidth = BASE_WINDOW_WIDTH
 local windowHeight = BASE_WINDOW_HEIGHT
 
@@ -70,6 +72,9 @@ function love.load()
 
     camera = Camera(0,0, 1.0)
     camera:lookAt(TileManager.centerPosition.x, TileManager.centerPosition.y)
+    camera.scale = 7.0
+
+    TileManager.getTileFromCell(14,14):setUnit("Human")
 end
 
 ------------------------------------------------------------------------------------

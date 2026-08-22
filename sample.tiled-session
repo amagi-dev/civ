@@ -1,0 +1,33 @@
+{
+    "activeFile": "",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "fileStates": {
+        "": {
+            "scaleInDock": 1
+        },
+        "map.tsx": {
+            "scaleInDock": 2,
+            "scaleInEditor": 11
+        }
+    },
+    "last.imagePath": "/home/amagi/dev/civ",
+    "map.fixedSize": false,
+    "map.height": 30,
+    "map.orientation": "4",
+    "map.tileHeight": 25,
+    "openFiles": [
+        "map.tsx"
+    ],
+    "project": "sample.tiled-project",
+    "property.type": "float",
+    "recentFiles": [
+        "map.tsx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 25,
+        "width": 32
+    }
+}
